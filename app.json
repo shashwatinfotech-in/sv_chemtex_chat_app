@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "ChemCom",
-    "slug": "ChemCom",
+    "name": "SV Chemtex",
+    "slug": "sv-chemtex",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,10 +20,16 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.prtham.svchemtex"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "73410ff0-fe1b-41a5-9681-959c6c11b9f6"
+      }
     }
   }
 }
